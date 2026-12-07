@@ -810,9 +810,10 @@ body > header img { display: none; }
   width: 76px;
   height: 56px;
   max-width: none;
+  margin-right: -10px;
   flex: 0 0 76px;
   object-fit: contain;
-  filter: brightness(1.8) contrast(1.15) drop-shadow(0 0 7px rgba(255, 194, 35, .25));
+  filter: brightness(1.15) contrast(1.08) drop-shadow(0 0 7px rgba(255, 194, 35, .25));
 }
 .site-nav .brand-name {
   display: flex;
